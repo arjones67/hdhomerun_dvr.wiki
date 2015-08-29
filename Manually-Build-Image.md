@@ -17,7 +17,10 @@ Instructions assume you're running Docker on Linux or Linux Virtual Machine.  I 
 2. `cd to REPO_HOME`
 3. Clone my repo
 
-`git clone https://github.com/arjones67/hdhomerun_dvr.git`
+    `git clone https://github.com/arjones67/hdhomerun_dvr.git`
 
-4. cd REPO_HOME/hdhomerun_dvr
+4. `cd REPO_HOME/hdhomerun_dvr`
 5. Optional: Modify my config files if you want to change anything
+6. Build the docker image.  Make sure you are in REPO_HOME/hdhomerun_dvr
+
+    `docker build -t <whatever you want to call your image> .`
