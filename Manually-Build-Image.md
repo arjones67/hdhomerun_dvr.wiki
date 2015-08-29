@@ -23,7 +23,8 @@ Instructions assume you're running Docker on Linux or Linux Virtual Machine.  I 
 5. Optional: Modify my config files if you want to change anything
 6. Build the docker image.  Make sure you are in REPO_HOME/hdhomerun_dvr
 
-    `docker build -t <whatever you want to call your image> .`
+    * `docker build -t <whatever you want to call your image> .`
+    * Note as part of this step the newest version of the record engine will be downloaded.
 7. Start your image!  See the repo's README or Docker Hub For additional config arguments that can be passed via the command line.
 
     `docker run -d --net=host arjones67/hdhomerun_dvr`
