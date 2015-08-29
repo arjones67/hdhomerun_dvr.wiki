@@ -11,13 +11,9 @@ It assumed you already have Docker and Git installed on system.  If you need hel
 Instructions assume you're running Docker on Linux or Linux Virtual Machine.  I know it's possible to run Docker on Mac or Windows using the tools within the Docker Toolbox, but I don't have experience with it.
 
 ## Build Instructions
-1. Create a directory to put all the files.
-
-    * I'll refer to this directory as REPO_HOME in this documentation
-
+1. Create a directory to put all the files.  I'll refer to this directory as REPO_HOME in this documentation
     `mkdir REPO_HOME`
-2. cd to REPO_HOME
-`cd REPO_HOME`
+2. `cd to REPO_HOME`
 3. Clone my repo
 `git clone https://github.com/arjones67/hdhomerun_dvr.git`
 4. cd REPO_HOME/hdhomerun_dvr
