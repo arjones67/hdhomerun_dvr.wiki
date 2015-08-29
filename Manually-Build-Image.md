@@ -1,16 +1,16 @@
-HDHomeRun DVR Docker Image Build Instructions
+# HDHomeRun DVR Docker Image Build Instructions
 
-Summary
+## Summary
 This documentation has instructions to manually build the image instead of downloading it from Docker Hub.
 
-Prerequisites
+## Prerequisites
 It assumed you already have Docker and Git installed on system.  If you need help installing them, see links for documentation on the appopriate sites.
 * https://docs.docker.com/
 * https://git-scm.com/downloads
 
 Instructions assume you're running Docker on Linux or Linux Virtual Machine.  I know it's possible to run Docker on Mac or Windows using the tools within the Docker Toolbox, but I don't have experience with it.
 
-Build Instructions
+## Build Instructions
 1. Create a directory to put all the files.
 
 * I'll refer to this directory as REPO_HOME in this documentation
