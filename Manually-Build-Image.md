@@ -16,6 +16,7 @@ Instructions assume you're running Docker on Linux or Linux Virtual Machine.  I 
     * I'll refer to this directory as REPO_HOME in this documentation
     * `mkdir REPO_HOME`
 2. `cd to REPO_HOME`
+
 3. Clone my repo
 
     * `git clone https://github.com/arjones67/hdhomerun_dvr.git`
