@@ -31,4 +31,4 @@ Instructions assume you're running Docker on Linux or Linux Virtual Machine.  I 
 7. Start your image! 
 
     * `docker run -d --net=host arjones67/hdhomerun_dvr`
-    * See the repo's README or Docker Hub For additional config arguments that can be passed via the command line.
+    * See the repo's README or Docker Hub for additional config arguments that can be passed via the command line.
