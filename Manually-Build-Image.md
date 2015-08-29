@@ -4,7 +4,7 @@
 This documentation has instructions to manually build the image instead of downloading it from Docker Hub.
 
 ## Prerequisites
-It assumed you already have Docker and Git installed on system.  If you need help installing them, see links for documentation on the appopriate sites.
+It is assumed you already have Docker and Git installed on your system.  If you need help installing them, see links for documentation on the appropriate sites.
 * https://docs.docker.com/
 * https://git-scm.com/downloads
 
@@ -24,3 +24,6 @@ Instructions assume you're running Docker on Linux or Linux Virtual Machine.  I 
 6. Build the docker image.  Make sure you are in REPO_HOME/hdhomerun_dvr
 
     `docker build -t <whatever you want to call your image> .`
+7. Start your image!
+
+    `docker run -d --net=host arjones67/hdhomerun_dvr`
