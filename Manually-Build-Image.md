@@ -12,7 +12,9 @@ Instructions assume you're running Docker on Linux or Linux Virtual Machine.  I 
 
 Build Instructions
 1. Create a directory to put all the files.
+
 * I'll refer to this directory as REPO_HOME in this documentation
+
 `mkdir REPO_HOME`
 2. cd to REPO_HOME
 `cd REPO_HOME`
