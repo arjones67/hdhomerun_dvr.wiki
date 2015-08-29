@@ -24,6 +24,6 @@ Instructions assume you're running Docker on Linux or Linux Virtual Machine.  I 
 6. Build the docker image.  Make sure you are in REPO_HOME/hdhomerun_dvr
 
     `docker build -t <whatever you want to call your image> .`
-7. Start your image!
+7. Start your image!  See the repo's README or Docker Hub For additional config arguments that can be passed via the command line.
 
     `docker run -d --net=host arjones67/hdhomerun_dvr`
