@@ -30,5 +30,5 @@ Instructions assume you're running Docker on Linux or Linux Virtual Machine.  I 
     * Note as part of this step the newest version of the record engine will be downloaded.
 7. Start your image! 
 
-    * `docker run -d --net=host arjones67/hdhomerun_dvr`
+    * `docker run -d --net=host <image name you gave in step 6>`
     * See the repo's README or Docker Hub for additional config arguments that can be passed via the command line.
